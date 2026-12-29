@@ -1,0 +1,25 @@
+# Environment variables (contains API keys - never commit!)
+.env
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Gradio temporary files
+.gradio/
+
+# Local SQLite database & generated output files
+data/*.db
+output/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

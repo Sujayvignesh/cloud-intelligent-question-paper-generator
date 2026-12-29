@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-community
+langgraph
+faiss-cpu
+pypdf
+python-docx
+reportlab
+gradio
+python-dotenv
